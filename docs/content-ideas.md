@@ -683,7 +683,6 @@ reavaliados antes da execução.
 
 ## 18. Limitações e pendências
 
-- Homologação HTTP completa com commits reais pendente.
 - Controle semântico de duplicidade não implementado.
 - Distribuição automática das categorias não implementada.
 - Seleção automática da pauta vencedora não implementada.
@@ -713,3 +712,59 @@ preservando os prefixos convencionais:
 
 O merge com a main deverá ocorrer somente após
 a homologação final e aprovação das alterações.
+
+## 20. Homologação HTTP completa
+
+Homologação realizada em 11/12/2026.
+
+### Script de execução
+
+scripts/homologar-content-ideas-http.js
+
+### Comando
+
+node scripts/homologar-content-ideas-http.js --execute
+
+### Resultados
+
+- 31 testes HTTP aprovados.
+- Nenhum teste reprovado.
+- 3 pautas persistidas com COMMIT real.
+- Persistência confirmada por consulta independente.
+- Autenticação validada.
+- Isolamento entre marcas validado.
+- Concorrência e idempotência validadas.
+- Pontuação editorial retornada como number ou null.
+- Limpeza controlada concluída.
+- Nenhum registro residual.
+- Quantidades originais das tabelas preservadas.
+
+### Resultado consolidado do módulo
+
+| Suíte                 | Testes aprovados |
+| --------------------- | ---------------: |
+| Regressão da API      |                4 |
+| Validator             |               32 |
+| Repository            |               23 |
+| Service               |               53 |
+| Controller            |               23 |
+| Routes                |               16 |
+| Normalização          |               10 |
+| Integração PostgreSQL |               34 |
+| Homologação HTTP      |               31 |
+| Total                 |              226 |
+
+### Conclusão
+
+O módulo Content Ideas está homologado de ponta
+a ponta e apto para integração à branch principal.
+
+A integração com o workflow n8n será realizada
+em uma etapa posterior.
+
+A homologação HTTP deve ser executada somente
+em ambiente controlado, sem workflows ativos e
+com a tabela content_ideas vazia.
+
+Não foram utilizadas ferramentas externas nem
+coleções Postman para a homologação.
