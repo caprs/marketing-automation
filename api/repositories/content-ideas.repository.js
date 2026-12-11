@@ -374,6 +374,50 @@ async function updateIdeaStatus({ id, brand_id, current_status, status }, db = p
   return normalizeIdea(result.rows[0]);
 }
 
+async function markIdeaAsUsed({ id, brand_id, post_id }, db) {
+  if (!db || db === pool || typeof db.query !== "function") {
+    throw new Error("O consumo da pauta exige um cliente PostgreSQL transacional.");
+  }
+
+  const result = await db.query(
+    `
+      UPDATE content_ideas
+      SET
+        status = 'USED',
+        updated_at = NOW()
+
+      WHERE id = $1
+
+        AND brand_id = $2
+
+        AND status = 'APPROVED'
+
+        AND brand_kit_id IS NOT NULL
+
+        AND EXISTS (
+          SELECT 1
+
+          FROM content_posts AS cp
+
+          WHERE cp.id = $3
+
+            AND cp.idea_id = content_ideas.id
+
+            AND cp.brand_id = content_ideas.brand_id
+
+            AND cp.brand_kit_id = content_ideas.brand_kit_id
+
+            AND cp.status = 'DRAFT'
+        )
+
+      RETURNING
+        ${IDEA_COLUMNS}
+    `,
+    [id, brand_id, post_id],
+  );
+
+  return normalizeIdea(result.rows[0]);
+}
 module.exports = {
   findBrandById,
   lockBrandById,
@@ -387,4 +431,6 @@ module.exports = {
 
   listIdeas,
   updateIdeaStatus,
+
+  markIdeaAsUsed,
 };
