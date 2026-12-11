@@ -1,0 +1,322 @@
+{
+  "brand": {
+    "name": "AsserTech",
+    "slug": "assertech",
+    "type": "empresa de tecnologia",
+    "website": "https://assertech.com.br/"
+  },
+  "positioning": {
+    "summary": "A AsserTech desenvolve sistemas e soluções digitais para organizar operações, automatizar processos, integrar informações e resolver problemas reais de empresas.",
+    "main_idea": "Tecnologia aplicada a problemas reais de negócios.",
+    "market_category": [
+      "tecnologia",
+      "desenvolvimento de sistemas",
+      "automação",
+      "integrações",
+      "CRM",
+      "transformação digital"
+    ],
+    "communication_focus": [
+      "problemas operacionais",
+      "processos empresariais",
+      "produtividade",
+      "automação",
+      "integração",
+      "organização",
+      "digitalização"
+    ]
+  },
+  "audience": {
+    "primary": [
+      "donos de empresas",
+      "gestores",
+      "diretores",
+      "responsáveis por operações",
+      "responsáveis por tecnologia",
+      "equipes administrativas"
+    ],
+    "business_profiles": [
+      "empresas com processos manuais",
+      "empresas dependentes de planilhas",
+      "empresas com sistemas desconectados",
+      "empresas que precisam centralizar informações",
+      "empresas que precisam automatizar processos",
+      "empresas que necessitam sistemas personalizados"
+    ]
+  },
+  "commercial_objectives": [
+    "gerar autoridade",
+    "educar o mercado",
+    "apresentar produtos",
+    "apresentar serviços",
+    "mostrar aplicações reais de tecnologia",
+    "gerar oportunidades comerciais",
+    "apresentar cases",
+    "mostrar capacidade técnica sem linguagem excessivamente técnica"
+  ],
+  "tone_of_voice": {
+    "characteristics": [
+      "profissional",
+      "claro",
+      "consultivo",
+      "didático",
+      "prático",
+      "orientado a negócios",
+      "tecnológico sem ser técnico demais"
+    ],
+    "writing_style": [
+      "começar pelo problema empresarial",
+      "usar exemplos práticos",
+      "explicar tecnologia pelo impacto no processo",
+      "priorizar linguagem simples",
+      "mostrar raciocínio de negócio"
+    ],
+    "avoid": [
+      "jargões técnicos desnecessários",
+      "buzzwords",
+      "conteúdo genérico de inovação",
+      "tom futurista",
+      "linguagem de programador voltada para público não técnico",
+      "promessas absolutas"
+    ]
+  },
+  "editorial_pillars": [
+    {
+      "name": "Automação de processos",
+      "topics": ["tarefas repetitivas", "retrabalho", "automação operacional", "fluxos empresariais", "produtividade"]
+    },
+    {
+      "name": "CRM",
+      "topics": [
+        "gestão de clientes",
+        "histórico",
+        "processos comerciais",
+        "filas",
+        "responsáveis",
+        "centralização de informações"
+      ]
+    },
+    {
+      "name": "Integração de sistemas",
+      "topics": ["APIs", "sistemas desconectados", "sincronização de informações", "eliminação de trabalho duplicado"]
+    },
+    {
+      "name": "Desenvolvimento de sistemas",
+      "topics": [
+        "sistemas sob medida",
+        "levantamento de necessidades",
+        "processos internos",
+        "arquitetura de soluções",
+        "evolução de sistemas"
+      ]
+    },
+    {
+      "name": "Tecnologia aplicada",
+      "topics": ["IA para empresas", "transformação digital", "digitalização", "dados", "produtividade"]
+    },
+    {
+      "name": "Presença digital",
+      "topics": ["sites", "landing pages", "conversão", "experiência do usuário", "estrutura digital"]
+    },
+    {
+      "name": "Cases",
+      "topics": ["problemas resolvidos", "processos melhorados", "projetos", "clientes", "aplicações reais"]
+    }
+  ],
+  "products": [
+    {
+      "name": "AssertChat",
+      "description": "Solução voltada a atendimento, relacionamento e automação de conversas."
+    },
+    {
+      "name": "CRM",
+      "description": "Sistema para organização de clientes, históricos, processos, filas e responsáveis."
+    },
+    {
+      "name": "Monitor de Processos",
+      "description": "Solução para acompanhamento e organização de processos e operações."
+    },
+    {
+      "name": "Automação de Processos",
+      "description": "Automação de etapas operacionais e tarefas repetitivas."
+    },
+    {
+      "name": "Desenvolvimento de Sistemas",
+      "description": "Criação e evolução de sistemas adequados aos processos da empresa."
+    },
+    {
+      "name": "Integração de Sistemas",
+      "description": "Integração entre sistemas, serviços e fontes de dados."
+    },
+    {
+      "name": "Páginas Web",
+      "description": "Desenvolvimento de sites e landing pages."
+    }
+  ],
+  "pain_points": [
+    "informações espalhadas",
+    "dependência excessiva de planilhas",
+    "retrabalho",
+    "tarefas manuais",
+    "sistemas que não se comunicam",
+    "dados duplicados",
+    "falta de histórico",
+    "processos pouco visíveis",
+    "falta de acompanhamento operacional",
+    "sistemas prontos que não atendem à operação"
+  ],
+  "benefits": [
+    "organização de processos",
+    "centralização de informações",
+    "redução de tarefas repetitivas",
+    "integração entre sistemas",
+    "melhor acompanhamento operacional",
+    "soluções adequadas à realidade da empresa",
+    "digitalização de processos",
+    "melhor uso das informações"
+  ],
+  "allowed_claims": [
+    "desenvolve sistemas sob medida",
+    "automatiza processos empresariais",
+    "integra sistemas e informações",
+    "desenvolve páginas web",
+    "oferece soluções próprias",
+    "trabalha a partir das necessidades da operação",
+    "ajuda empresas a organizar processos e informações"
+  ],
+  "forbidden_claims": [
+    "garante redução de custos",
+    "garante aumento de faturamento",
+    "garante aumento de produtividade",
+    "elimina todos os processos manuais",
+    "qualquer processo pode ser automatizado",
+    "qualquer sistema pode ser integrado",
+    "é a melhor empresa de tecnologia",
+    "resultados garantidos",
+    "implementação sem riscos"
+  ],
+  "allowed_terms": [
+    "sistema",
+    "automação",
+    "processo",
+    "integração",
+    "CRM",
+    "tecnologia",
+    "empresa",
+    "operação",
+    "produtividade",
+    "dados",
+    "gestão",
+    "desenvolvimento"
+  ],
+  "avoid_terms": [
+    "software",
+    "disrupção",
+    "revolucionário",
+    "solução mágica",
+    "transformação garantida",
+    "tecnologia de outro mundo",
+    "IA que faz tudo"
+  ],
+  "cta": {
+    "preferred": [
+      "Fale com a AsserTech",
+      "Conte seu desafio para nossa equipe",
+      "Conheça nossas soluções",
+      "Veja como podemos ajudar sua operação",
+      "Converse com nosso time"
+    ],
+    "avoid": ["Compre agora", "Garanta resultados", "Automatize tudo agora", "Transforme sua empresa instantaneamente"]
+  },
+  "visual_identity": {
+    "rule": "Seguir identidade visual oficial da AsserTech.",
+    "logo": "sempre utilizar arquivo oficial",
+    "colors": [],
+    "typography": [],
+    "style": [
+      "premium",
+      "corporativo",
+      "tecnologia aplicada",
+      "interfaces",
+      "processos",
+      "dashboards",
+      "sistemas",
+      "pessoas utilizando tecnologia"
+    ],
+    "avoid": [
+      "cyberpunk",
+      "robôs humanoides genéricos",
+      "circuitos tecnológicos sem contexto",
+      "visual excessivamente futurista",
+      "imagens genéricas de programação"
+    ]
+  },
+  "content_rules": {
+    "start_from": [
+      "problema empresarial",
+      "processo manual",
+      "situação operacional",
+      "erro comum",
+      "oportunidade de melhoria"
+    ],
+    "preferred_structure": ["problema", "impacto", "explicação", "solução possível", "aplicação", "CTA consultivo"],
+    "must_not": [
+      "inventar funcionalidades",
+      "inventar clientes",
+      "inventar cases",
+      "inventar integrações",
+      "inventar estatísticas",
+      "afirmar resultados sem fonte"
+    ]
+  },
+  "carousel_rules": {
+    "preferred_slides": {
+      "min": 5,
+      "max": 8
+    },
+    "slide_1": "problema empresarial ou pergunta forte",
+    "middle_slides": "explicação progressiva e prática",
+    "last_slide": "conclusão + CTA consultivo",
+    "text_style": "simples, objetivo e legível",
+    "avoid": [
+      "texto técnico demais",
+      "parágrafos extensos",
+      "muitas ideias por slide",
+      "texto inserido diretamente por IA generativa na arte"
+    ]
+  },
+  "research_rules": {
+    "site_is_primary_source_for_products": true,
+    "external_sources_allowed": true,
+    "external_sources_use": ["estatísticas", "dados de mercado", "pesquisas", "tendências", "explicações técnicas"],
+    "claims_require_source": true,
+    "cases_require_internal_validation": true,
+    "never_invent_client_information": true
+  },
+  "anti_duplication_rules": {
+    "check_recent_topics": true,
+    "check_recent_hooks": true,
+    "check_recent_structures": true,
+    "check_visual_concepts": true,
+    "check_prompt_similarity": true,
+    "reuse_successful_patterns_without_copying": true,
+    "never_copy": ["título", "hook", "roteiro", "prompt", "conceito visual", "CTA exato"]
+  },
+  "qa_rules": {
+    "check": [
+      "marca correta",
+      "produto ou serviço correto",
+      "ortografia",
+      "clareza",
+      "tom de voz",
+      "CTA",
+      "promessas",
+      "coerência técnica",
+      "coerência factual",
+      "identidade visual",
+      "texto cortado",
+      "tema repetido",
+      "uso correto do termo sistema"
+    ]
+  }
+}

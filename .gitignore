@@ -1,0 +1,60 @@
+# Dependencias
+node_modules/
+
+# Variaveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Credenciais
+credentials/
+secrets/
+*.pem
+*.key
+
+# Imagens e arquivos gerados
+output/
+
+# Logs
+logs/
+*.log
+
+# Backups
+backups/
+.refactor-backups/
+*.backup
+*.bak
+*.original
+
+# Arquivos temporarios
+tmp/
+*.tmp
+
+# PostgreSQL
+postgres-data/
+pgdata/
+*.dump
+*.sql.gz
+
+# Testes e cobertura
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Workflows ainda nao sanitizados
+n8n/
+workflows/
+
+# Estado local de execução
+*.pid
+.postgres/
+
+# Arquivos compactados
+*.zip
+*.tar.gz

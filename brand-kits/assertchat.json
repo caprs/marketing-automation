@@ -1,0 +1,546 @@
+{
+  "brand": {
+    "name": "AssertChat",
+    "slug": "assertchat",
+    "type": "plataforma de atendimento e relacionamento",
+    "website": "https://www.assertchat.com.br/"
+  },
+  "positioning": {
+    "summary": "O AssertChat ajuda empresas a organizar atendimento, relacionamento, agenda e oportunidades comerciais pelo WhatsApp, combinando automação, inteligência artificial e atendimento humano.",
+    "main_idea": "Transformar conversas no WhatsApp em uma operação mais organizada, acompanhável e eficiente.",
+    "market_category": [
+      "atendimento",
+      "WhatsApp",
+      "automação",
+      "inteligência artificial",
+      "relacionamento com clientes"
+    ],
+    "communication_focus": [
+      "problemas reais de atendimento",
+      "organização de conversas",
+      "produtividade",
+      "automação",
+      "recuperação de oportunidades",
+      "agenda",
+      "gestão de equipes",
+      "experiência do cliente",
+      "tendências de tecnologia aplicadas a negócios",
+      "comparação de ferramentas de atendimento e automação",
+      "divulgação contextual do AssertChat"
+    ],
+    "editorial_mission": "Atrair pela informação, engajar pela relevância, construir autoridade pelo conhecimento e converter pela divulgação do AssertChat. A marca é o centro da estratégia, sem precisar ser o assunto de todos os posts."
+  },
+  "audience": {
+    "primary": [
+      "donos de empresas",
+      "gestores comerciais",
+      "gestores de atendimento",
+      "equipes de vendas",
+      "equipes de atendimento",
+      "recepcionistas"
+    ],
+    "business_profiles": [
+      "empresas que usam WhatsApp como canal de atendimento",
+      "empresas com alto volume de conversas",
+      "empresas que trabalham com agendamento",
+      "empresas que fazem vendas pelo WhatsApp",
+      "empresas que precisam acompanhar leads",
+      "operações com múltiplos atendentes"
+    ],
+    "examples": [
+      "clínicas",
+      "odontologia",
+      "salões",
+      "barbearias",
+      "pet shops",
+      "restaurantes",
+      "correspondentes",
+      "empresas de serviços"
+    ]
+  },
+  "commercial_objectives": [
+    "gerar conhecimento de marca",
+    "demonstrar funcionalidades",
+    "educar sobre problemas de atendimento",
+    "mostrar aplicações práticas de automação",
+    "gerar leads",
+    "estimular solicitação de demonstração",
+    "aumentar reconhecimento e consideração da marca por meio de conteúdo relevante",
+    "estimular comentários, compartilhamentos e salvamentos",
+    "posicionar o AssertChat no contexto do mercado de atendimento e automação"
+  ],
+  "tone_of_voice": {
+    "characteristics": [
+      "claro",
+      "direto",
+      "didático",
+      "prático",
+      "profissional",
+      "acessível",
+      "comercial sem exagero",
+      "envolvente",
+      "curioso",
+      "humano",
+      "editorial",
+      "bem-humorado quando pertinente"
+    ],
+    "writing_style": [
+      "usar linguagem natural e ritmo variado",
+      "alternar perguntas, fatos, histórias, contrastes e exemplos",
+      "ser conciso sem sacrificar contexto ou substância",
+      "entregar valor antes da oferta comercial quando apropriado",
+      "adaptar tom e CTA à categoria e ao nível de exposição"
+    ],
+    "avoid": [
+      "linguagem excessivamente técnica",
+      "buzzwords",
+      "tom futurista exagerado",
+      "promessas milagrosas",
+      "linguagem robótica",
+      "texto genérico sobre inteligência artificial",
+      "frases prontas e legendas intercambiáveis",
+      "estrutura dor-solução-venda em todos os posts",
+      "perguntas retóricas repetidas",
+      "tom publicitário em notícias e humor"
+    ]
+  },
+  "editorial_pillars": [
+    {
+      "name": "Atendimento",
+      "topics": [
+        "organização de conversas",
+        "múltiplos atendentes",
+        "tempo de resposta",
+        "transferência de atendimento",
+        "gestão de contatos"
+      ]
+    },
+    {
+      "name": "Inteligência artificial",
+      "topics": [
+        "IA no atendimento",
+        "automação de respostas",
+        "triagem",
+        "tarefas repetitivas",
+        "IA combinada com atendimento humano"
+      ]
+    },
+    {
+      "name": "Agenda",
+      "topics": ["agendamento", "confirmação", "lembrete", "reagendamento", "redução de horários ociosos"]
+    },
+    {
+      "name": "Vendas",
+      "topics": [
+        "recuperação de leads",
+        "follow-up",
+        "orçamentos esquecidos",
+        "reativação de clientes",
+        "campanhas",
+        "recompra"
+      ]
+    },
+    {
+      "name": "Gestão",
+      "topics": [
+        "organização da equipe",
+        "acompanhamento do atendimento",
+        "volume de conversas",
+        "produtividade",
+        "oportunidades paradas"
+      ]
+    },
+    {
+      "name": "Produto",
+      "topics": ["demonstrações", "funcionalidades", "casos de uso", "fluxos reais de atendimento", "integrações"]
+    },
+    {
+      "name": "Notícias e tendências",
+      "topics": [
+        "atualizações de WhatsApp Business",
+        "novidades de IA aplicada a negócios",
+        "tendências de experiência do cliente",
+        "mudanças em canais de comunicação"
+      ]
+    },
+    {
+      "name": "Ferramentas e comparativos",
+      "topics": [
+        "plataformas de atendimento",
+        "chatbots e agentes de IA",
+        "CRM e gestão de relacionamento",
+        "ferramentas de produtividade",
+        "critérios de escolha e limitações"
+      ]
+    },
+    {
+      "name": "Experiência do cliente",
+      "topics": [
+        "qualidade do atendimento",
+        "jornada do cliente",
+        "continuidade de conversas",
+        "comunicação clara",
+        "métricas de atendimento"
+      ]
+    },
+    {
+      "name": "Humor e interação",
+      "topics": [
+        "situações cotidianas de atendimento",
+        "mitos e verdades",
+        "perguntas para gestores",
+        "curiosidades",
+        "desafios e enquetes"
+      ]
+    }
+  ],
+  "pain_points": [
+    "clientes aguardando atendimento",
+    "conversas perdidas",
+    "leads esquecidos",
+    "orçamentos sem acompanhamento",
+    "clientes sem retorno",
+    "horários vagos",
+    "tarefas repetitivas",
+    "equipe sobrecarregada",
+    "falta de organização no WhatsApp",
+    "dificuldade para acompanhar atendimentos"
+  ],
+  "benefits": [
+    "maior organização do atendimento",
+    "centralização das conversas",
+    "automatização de tarefas repetitivas",
+    "melhor acompanhamento de clientes",
+    "redução de esquecimentos",
+    "mais produtividade para a equipe",
+    "melhor acompanhamento de oportunidades",
+    "integração entre automação e atendimento humano"
+  ],
+  "allowed_claims": [
+    "ajuda a organizar o atendimento",
+    "permite automatizar etapas do atendimento",
+    "ajuda equipes a acompanhar conversas",
+    "pode apoiar processos de agendamento",
+    "permite estruturar campanhas",
+    "pode ajudar na recuperação de contatos e oportunidades",
+    "combina automação com atendimento humano"
+  ],
+  "forbidden_claims": [
+    "garante aumento de vendas",
+    "garante redução de custos",
+    "garante aumento de conversão",
+    "elimina completamente a necessidade de pessoas",
+    "responde perfeitamente todos os clientes",
+    "funciona sem qualquer configuração",
+    "gera vendas automaticamente",
+    "garante que nenhum lead será perdido",
+    "é a melhor plataforma do mercado"
+  ],
+  "allowed_terms": [
+    "WhatsApp",
+    "atendimento",
+    "automação",
+    "inteligência artificial",
+    "IA",
+    "clientes",
+    "leads",
+    "conversas",
+    "agenda",
+    "campanhas",
+    "equipe",
+    "relacionamento",
+    "oportunidades"
+  ],
+  "avoid_terms": [
+    "robô que substitui funcionários",
+    "vendas garantidas",
+    "lucro garantido",
+    "automação perfeita",
+    "100% automático sem supervisão",
+    "IA infalível"
+  ],
+  "cta": {
+    "preferred": [
+      "Conheça o AssertChat",
+      "Veja como o AssertChat funciona",
+      "Fale com nossa equipe",
+      "Solicite uma demonstração",
+      "Descubra como organizar seu atendimento"
+    ],
+    "avoid": ["Compre agora", "Garanta seus resultados", "Venda mais imediatamente", "Nunca mais perca clientes"],
+    "by_objective": {
+      "engajamento": ["Qual é a sua experiência com isso?", "Compartilhe com alguém que trabalha com atendimento."],
+      "educacao": ["Salve para consultar depois.", "Envie para sua equipe."],
+      "autoridade": ["O que essa mudança representa para sua operação?"],
+      "consideracao": ["Conheça a proposta do AssertChat."],
+      "conversao": [
+        "Conheça o AssertChat",
+        "Veja como o AssertChat funciona",
+        "Fale com nossa equipe",
+        "Solicite uma demonstração",
+        "Descubra como organizar seu atendimento"
+      ]
+    },
+    "usage_rule": "Exemplos de intenção, não frases obrigatórias. Variar redação; permitir conclusão sem CTA comercial."
+  },
+  "visual_identity": {
+    "rule": "Usar identidade visual oficial do AssertChat.",
+    "logo": "sempre utilizar arquivo oficial",
+    "colors": [],
+    "typography": [],
+    "style": [
+      "tecnologia acessível",
+      "interfaces",
+      "WhatsApp",
+      "conversas",
+      "dashboards",
+      "fluxos",
+      "pessoas utilizando tecnologia",
+      "editorial tecnológico",
+      "infografia",
+      "tipografia expressiva",
+      "ilustração conceitual",
+      "comparativos gráficos",
+      "humor visual",
+      "capturas reais autorizadas do produto"
+    ],
+    "avoid": [
+      "robôs humanoides genéricos",
+      "visual cyberpunk",
+      "excesso de elementos futuristas",
+      "ícones aleatórios de IA",
+      "repetição sistemática de pessoas em escritórios e celulares",
+      "interfaces fictícias apresentadas como reais",
+      "logos de terceiros gerados incorretamente",
+      "mesmo enquadramento em todas as publicações"
+    ],
+    "variation_rule": "Escolher estilo conforme pauta e histórico; manter identidade oficial e coerência dentro do carrossel. Texto e logo aplicados pelo renderer; dados e interfaces reais devem ser inseridos com materiais verificados."
+  },
+  "content_rules": {
+    "start_from": [
+      "problema real",
+      "situação cotidiana",
+      "dúvida frequente",
+      "funcionalidade aplicada",
+      "notícia verificada",
+      "pergunta interessante",
+      "comparativo",
+      "curiosidade",
+      "história hipotética",
+      "dado com fonte",
+      "demonstração documentada"
+    ],
+    "preferred_structure": [
+      "gancho relevante",
+      "desenvolvimento coerente com o tema",
+      "conclusão útil",
+      "CTA adequado ao objetivo quando pertinente"
+    ],
+    "must_not": [
+      "inventar funcionalidades",
+      "inventar integrações",
+      "inventar preços",
+      "inventar métricas",
+      "inventar clientes",
+      "inventar cases",
+      "forçar divulgação comercial em todos os conteúdos",
+      "reutilizar legenda ou slides genéricos como correção",
+      "inventar novidades ou fontes",
+      "depreciar concorrentes ou inventar comparações",
+      "atribuir funcionalidades de terceiros ao AssertChat",
+      "apresentar hipótese ou opinião como fato"
+    ],
+    "narrative_variants": [
+      "notícia: fato, contexto, impacto, conclusão",
+      "comparativo: critérios, diferenças, limitações, escolha",
+      "tutorial: objetivo, etapas, exemplo, resumo",
+      "storytelling: cenário, conflito, aprendizado",
+      "mitos e verdades",
+      "checklist",
+      "curiosidade com explicação",
+      "demonstração de produto comprovada"
+    ],
+    "claim_policy": {
+      "product": "Somente afirmações sustentadas por allowed_claims e documentação oficial; paráfrases fiéis são permitidas sem ampliar o sentido.",
+      "external": "Afirmações sobre terceiros e fatos de mercado exigem fonte apropriada; não exigem allowed_claim do AssertChat.",
+      "non_product": "Humor, perguntas e orientações gerais não precisam de claim de produto; fatos verificáveis continuam sujeitos a validação.",
+      "correction": "Corrigir apenas o trecho problemático, preservar pauta, intenção e fatos; revalidar roteiro e legenda juntos antes de gerar imagens. Se não for possível, encaminhar para revisão."
+    },
+    "caption_rules": {
+      "style": "Natural, específica do carrossel, com contexto suficiente e sem fórmula fixa.",
+      "hashtags": "Usar 3 a 5 hashtags pertinentes e variáveis; #AssertChat obrigatório na divulgação direta ou contextual.",
+      "cta": "Alternar salvar, comentar, compartilhar, refletir, conhecer a plataforma ou solicitar demonstração conforme objetivo.",
+      "avoid": [
+        "legenda fixa de contingência",
+        "repetir literalmente o roteiro",
+        "inserir IA ou WhatsApp sem relação com a pauta"
+      ]
+    }
+  },
+  "carousel_rules": {
+    "preferred_slides": {
+      "min": 5,
+      "max": 8
+    },
+    "slide_1": "Gancho específico que desperte curiosidade: fato, pergunta, contraste, história ou benefício comprovado.",
+    "middle_slides": "uma ideia principal por slide",
+    "last_slide": "Conclusão coerente e CTA quando pertinente; o papel técnico cta pode conter apenas fechamento editorial.",
+    "text_style": "Legível, envolvente e concreto; ajustar densidade ao conteúdo sem sacrificar clareza.",
+    "avoid": [
+      "parágrafos longos",
+      "excesso de texto",
+      "múltiplos conceitos no mesmo slide",
+      "texto gerado dentro da imagem por IA"
+    ],
+    "current_workflow_slides": 6
+  },
+  "research_rules": {
+    "site_is_primary_source_for_product": true,
+    "external_sources_allowed": true,
+    "external_sources_use": [
+      "estatísticas",
+      "dados de mercado",
+      "tendências",
+      "contexto educacional",
+      "notícias",
+      "lançamentos de ferramentas",
+      "comparativos",
+      "documentação de terceiros"
+    ],
+    "product_claims_must_be_verified": true,
+    "never_assume_unpublished_features": true,
+    "required_for": [
+      "noticias_tendencias",
+      "ferramentas_comparativos",
+      "estatísticas",
+      "afirmações externas específicas"
+    ],
+    "news_preferred_age_days": 7,
+    "news_max_age_days": 30,
+    "source_priority": [
+      "documentação e comunicados oficiais",
+      "pesquisas originais",
+      "portais especializados confiáveis"
+    ],
+    "source_metadata": ["title", "url", "publisher", "published_at", "retrieved_at", "supported_claims"],
+    "verification_rules": [
+      "Confirmar data do evento e da publicação.",
+      "Não inventar URL, números, datas ou funcionalidades.",
+      "Distinguir anúncio, disponibilidade efetiva e previsão.",
+      "Se não houver notícia relevante comprovada, selecionar outra categoria.",
+      "Incluir atribuição quando pertinente e manter referências no registro editorial."
+    ]
+  },
+  "anti_duplication_rules": {
+    "check_recent_topics": true,
+    "check_recent_hooks": true,
+    "check_recent_structures": true,
+    "check_visual_concepts": true,
+    "check_prompt_similarity": true,
+    "reuse_successful_patterns_without_copying": true,
+    "never_copy": ["título", "hook", "roteiro", "prompt", "conceito visual", "CTA exato"],
+    "semantic_comparison_required": true,
+    "history_days": 60,
+    "minimum_recent_records_target": 40,
+    "compare_fields": [
+      "topic",
+      "hook",
+      "content_angle",
+      "key_message",
+      "caption",
+      "narrative_structure",
+      "visual_concept"
+    ],
+    "rules": [
+      "Comparar significado, não apenas palavras.",
+      "Bloquear legendas idênticas e paráfrases sem valor novo.",
+      "Permitir revisitar tema somente com fato novo, público, aplicação ou abordagem materialmente distinta.",
+      "Comparar candidatos entre si e com rascunhos ativos, agendados e publicados."
+    ]
+  },
+  "qa_rules": {
+    "check": [
+      "marca correta",
+      "produto correto",
+      "ortografia",
+      "clareza",
+      "CTA correto",
+      "promessas comerciais",
+      "funcionalidades citadas",
+      "identidade visual",
+      "texto cortado",
+      "repetição editorial",
+      "coerência factual",
+      "adequação da exposição comercial",
+      "atualidade e evidência das fontes",
+      "comparação imparcial",
+      "coerência entre legenda, roteiro e imagens",
+      "originalidade semântica",
+      "valor editorial concreto",
+      "ausência de correções genéricas"
+    ],
+    "failure_action": "Revisar contextualmente, revalidar e bloquear geração visual ou envio ao Buffer se persistirem problemas; nunca substituir por conteúdo fixo."
+  },
+  "editorial_strategy": {
+    "policy_version": 2,
+    "distribution_window_posts": 20,
+    "categories": [
+      {
+        "id": "produto",
+        "weight": 30,
+        "objective": "conversao",
+        "brand_exposure": "direct",
+        "description": "Recursos comprovados, benefícios, demonstrações e casos de uso hipotéticos identificados como tais."
+      },
+      {
+        "id": "educacao",
+        "weight": 25,
+        "objective": "educacao",
+        "brand_exposure": "contextual",
+        "description": "Guias, checklists, erros comuns e aplicações práticas."
+      },
+      {
+        "id": "noticias_tendencias",
+        "weight": 20,
+        "objective": "autoridade",
+        "description": "Novidades verificadas relevantes para atendimento, comunicação e automação."
+      },
+      {
+        "id": "ferramentas_comparativos",
+        "weight": 15,
+        "objective": "consideracao",
+        "description": "Ferramentas semelhantes ou complementares, comparações imparciais e critérios de escolha."
+      },
+      {
+        "id": "humor_interacao",
+        "weight": 10,
+        "objective": "engajamento",
+        "description": "Humor respeitoso, curiosidades, perguntas e situações reconhecíveis."
+      }
+    ],
+    "brand_exposure_targets": {
+      "direct": 30,
+      "contextual": 40,
+      "institutional": 30
+    },
+    "brand_exposure_rules": {
+      "direct": "AssertChat é protagonista; apresentar benefícios e recursos comprovados e CTA comercial pertinente.",
+      "contextual": "Relacionar o tema naturalmente à proposta ou a um benefício comprovado do AssertChat, sem inventar integração ou equivalência.",
+      "institutional": "Manter assinatura visual oficial; não forçar menção textual nem CTA comercial."
+    },
+    "rotation_rules": [
+      "Selecionar categorias e níveis de exposição com maior déficit em relação às metas na janela móvel de 20 posts.",
+      "Produto exige exposição direta; nas demais categorias usar contextual ou institucional conforme pertinência.",
+      "Evitar repetir categoria, benefício principal, gancho e estrutura em publicações consecutivas quando houver alternativa relevante.",
+      "Priorizar qualidade e evidência; nunca fabricar notícia ou conexão comercial para cumprir cotas.",
+      "Considerar rascunhos ativos, agendados e publicados, deduplicados por post_id; excluir rejeitados e descartados das cotas."
+    ],
+    "selection_weights": {
+      "engagement_potential": 30,
+      "originality": 25,
+      "audience_relevance": 20,
+      "timeliness": 15,
+      "brand_alignment": 10
+    }
+  }
+}
