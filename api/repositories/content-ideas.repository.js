@@ -2,8 +2,6 @@ const pool = require("../config/database");
 
 /**
  * Campos retornados nas consultas de pautas.
- * Mantemos uma seleção explícita para preservar
- * o contrato da aplicação.
  */
 const IDEA_COLUMNS = `
   id,
@@ -25,6 +23,45 @@ const IDEA_COLUMNS = `
   created_at,
   updated_at
 `;
+
+/**
+ * Normaliza os tipos retornados pelo PostgreSQL.
+ *
+ * O driver pg retorna colunas numeric como string,
+ * enquanto consultas com agregação JSONB podem
+ * retornar esses mesmos valores como number.
+ *
+ * O contrato de pautas utiliza number ou null
+ * para editorial_score.
+ */
+function normalizeIdea(idea) {
+  if (!idea) {
+    return null;
+  }
+
+  // Preserva objetos que não possuem este campo.
+  if (!Object.prototype.hasOwnProperty.call(idea, "editorial_score")) {
+    return idea;
+  }
+
+  if (idea.editorial_score == null) {
+    return {
+      ...idea,
+      editorial_score: null,
+    };
+  }
+
+  const score = Number(idea.editorial_score);
+
+  if (!Number.isFinite(score) || score < 0 || score > 100) {
+    throw new Error("Pontuação editorial inválida retornada pelo PostgreSQL.");
+  }
+
+  return {
+    ...idea,
+    editorial_score: score,
+  };
+}
 
 /**
  * Busca uma marca pelo identificador.
@@ -49,9 +86,6 @@ async function findBrandById(brandId, db = pool) {
 /**
  * Busca e bloqueia a marca durante uma transação.
  *
- * O bloqueio também permite sincronizar a criação
- * de pautas com o versionamento dos Brand Kits.
- *
  * Deve receber um client com transação ativa.
  */
 async function lockBrandById(brandId, db) {
@@ -73,15 +107,8 @@ async function lockBrandById(brandId, db) {
 }
 
 /**
- * Consulta uma versão específica do Brand Kit.
- *
- * Não restringimos a consulta à versão ativa,
- * pois precisamos distinguir:
- *
- * - Brand Kit inexistente;
- * - Brand Kit de outra marca;
- * - Brand Kit histórico;
- * - Brand Kit ativo.
+ * Consulta uma versão específica do Brand Kit,
+ * incluindo versões históricas.
  */
 async function findBrandKitById(brandKitId, db = pool) {
   const result = await db.query(
@@ -104,8 +131,6 @@ async function findBrandKitById(brandKitId, db = pool) {
 /**
  * Bloqueia o Brand Kit contra alterações durante
  * a criação de uma pauta.
- *
- * Deve receber um client com transação ativa.
  */
 async function lockBrandKitById(brandKitId, db) {
   const result = await db.query(
@@ -128,9 +153,6 @@ async function lockBrandKitById(brandKitId, db) {
 
 /**
  * Insere uma nova pauta editorial.
- *
- * As regras de negócio e os dados devem ser
- * validados antes de chamar este método.
  */
 async function createIdea(idea, db = pool) {
   const result = await db.query(
@@ -194,7 +216,7 @@ async function createIdea(idea, db = pool) {
     ],
   );
 
-  return result.rows[0];
+  return normalizeIdea(result.rows[0]);
 }
 
 /**
@@ -213,14 +235,12 @@ async function findIdeaById(ideaId, brandId, db = pool) {
     [ideaId, brandId],
   );
 
-  return result.rows[0] ?? null;
+  return normalizeIdea(result.rows[0]);
 }
 
 /**
  * Consulta e bloqueia uma pauta durante
  * uma atualização transacional.
- *
- * Deve receber um client com transação ativa.
  */
 async function lockIdeaById(ideaId, brandId, db) {
   const result = await db.query(
@@ -235,12 +255,12 @@ async function lockIdeaById(ideaId, brandId, db) {
     [ideaId, brandId],
   );
 
-  return result.rows[0] ?? null;
+  return normalizeIdea(result.rows[0]);
 }
 
 /**
- * Constrói os filtros utilizando exclusivamente
- * parâmetros SQL e nomes de colunas conhecidos.
+ * Constrói filtros utilizando parâmetros SQL
+ * e nomes de colunas conhecidos.
  */
 function buildIdeaFilters(filters) {
   const conditions = ["brand_id = $1"];
@@ -259,7 +279,6 @@ function buildIdeaFilters(filters) {
     }
   }
 
-  // Limita a consulta ao período informado.
   if (filters.days != null) {
     values.push(filters.days);
 
@@ -281,10 +300,7 @@ function buildIdeaFilters(filters) {
 
 /**
  * Consulta pautas editoriais com filtros
- * e paginação.
- *
- * A quantidade total e os registros são obtidos
- * na mesma consulta, utilizando o mesmo snapshot.
+ * e paginação consistente.
  */
 async function listIdeas(filters, db = pool) {
   const { where, values } = buildIdeaFilters(filters);
@@ -329,17 +345,14 @@ async function listIdeas(filters, db = pool) {
 
   return {
     total: Number(result.rows[0].total),
-    ideas: result.rows[0].ideas,
+
+    ideas: result.rows[0].ideas.map(normalizeIdea),
   };
 }
 
 /**
- * Atualiza o status de uma pauta.
- *
- * O status esperado protege contra alterações
- * concorrentes ou estados desatualizados.
- *
- * A validação das transições pertence ao service.
+ * Atualiza o status de uma pauta, protegendo
+ * contra estados desatualizados.
  */
 async function updateIdeaStatus({ id, brand_id, current_status, status }, db = pool) {
   const result = await db.query(
@@ -358,7 +371,7 @@ async function updateIdeaStatus({ id, brand_id, current_status, status }, db = p
     [status, id, brand_id, current_status],
   );
 
-  return result.rows[0] ?? null;
+  return normalizeIdea(result.rows[0]);
 }
 
 module.exports = {
