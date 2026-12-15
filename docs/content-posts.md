@@ -639,7 +639,7 @@ O bloqueio transacional e o índice único impedem a criação
 de múltiplas publicações para uma mesma pauta.
 
 A homologação de duas requisições HTTP simultâneas utilizando
-commits reais será realizada na etapa 09.11.
+commits reais foi concluída na etapa 09.11.
 
 ## 15. Metadados editoriais
 
@@ -947,7 +947,7 @@ Portanto, essa homologação comprova o comportamento das
 operações SQL, dos bloqueios e dos rollbacks, mas não
 substitui a homologação HTTP com commits definitivos.
 
-Essa verificação pertence à etapa 09.11.
+Essa verificação foi concluída na etapa 09.11.
 
 ## 23. Resultado consolidado
 
@@ -956,7 +956,8 @@ Essa verificação pertence à etapa 09.11.
 | Testes automatizados da aplicação |       388 |
 | Homologação de unicidade          |        13 |
 | Homologação transacional          |        30 |
-| Total                             |       431 |
+| Homologação HTTP real | 30 |
+| Total | 461 |
 
 Não foram registradas falhas nessas execuções.
 
@@ -966,10 +967,6 @@ cobertos.
 
 ## 24. Pendências conhecidas
 
-- Homologar requisições HTTP utilizando o banco real.
-- Homologar commits definitivos.
-- Homologar duas requisições concorrentes para a mesma pauta.
-- Verificar a limpeza controlada dos registros da homologação HTTP.
 - Integrar o novo contrato ao workflow n8n.
 - Remover futuramente a exceção de autenticação do fluxo legado.
 - Avaliar atualização do Node.js para a versão 22 ou superior,
@@ -984,7 +981,93 @@ A implementação do módulo Content Posts encontra-se
 homologada nos testes automatizados e nas verificações
 transacionais realizadas no PostgreSQL.
 
-A homologação HTTP definitiva e a integração da branch
-feature/content-posts à main permanecem pendentes.
+A homologação HTTP definitiva foi concluída. O merge na main permanece pendente.
 
 O workflow n8n ainda não foi alterado.
+
+
+## 26. Homologação HTTP definitiva
+
+Data: 15/12/2026.
+
+### 26.1. Script
+
+scripts/homologar-content-posts-http.js
+
+Comando de execução autorizada:
+
+    node scripts/homologar-content-posts-http.js --execute
+
+### 26.2. Resultados
+
+- Testes automatizados: 388/388.
+- Homologação de unicidade: 13/13.
+- Homologação transacional PostgreSQL: 30/30.
+- Homologação HTTP real: 30/30.
+- Total consolidado: 461 verificações aprovadas.
+- Falhas na execução definitiva: 0.
+- Registros residuais: 0.
+- Tabelas monitoradas: 13.
+- Publicações históricas preservadas: 82.
+- Contagens e assinaturas dos registros preservadas.
+
+### 26.3. Concorrência HTTP
+
+Duas requisições simultâneas para a mesma pauta retornaram:
+
+- HTTP 201: CREATED.
+- HTTP 409: IDEA_ALREADY_USED.
+
+Somente uma publicação foi persistida.
+A pauta foi consumida corretamente com status USED.
+
+### 26.4. Preservação dos registros
+
+| Tabela | Antes | Durante | Depois |
+|---|---:|---:|---:|
+| automation_runs | 0 | 0 | 0 |
+| brand_kits | 3 | 3 | 3 |
+| brands | 2 | 2 | 2 |
+| buffer_publications | 14 | 14 | 14 |
+| content_assets | 510 | 510 | 510 |
+| content_fingerprints | 0 | 0 | 0 |
+| content_ideas | 0 | 5 | 0 |
+| content_metrics | 0 | 0 | 0 |
+| content_posts | 82 | 86 | 82 |
+| content_reviews | 3 | 3 | 3 |
+| content_slides | 492 | 492 | 492 |
+| editorial_insights | 0 | 0 | 0 |
+| metricool_publications | 0 | 0 | 0 |
+
+### 26.5. Correção durante a homologação
+
+A primeira execução aprovou os 30 testes HTTP, mas falhou
+na validação das dependências durante a limpeza.
+
+O driver PostgreSQL interpretava name[] como texto.
+
+A consulta foi corrigida com SELECT a.attname::text.
+
+Os nove registros temporários foram removidos por recuperação
+controlada, sem alterações nos demais registros durante a limpeza.
+
+A segunda execução foi concluída integralmente, incluindo
+a limpeza automática e a comparação das assinaturas.
+
+### 26.6. Evidências
+
+Identificador da execução definitiva:
+
+2d3ab2d5-24eb-46c9-a9e4-3b1122eeea58
+
+Assinatura consolidada:
+
+e38dd84af49fcf042a7e5c38de9a1d7eafe68c0eacc7e3eb822f50fa60c1f3fc
+
+### 26.7. Conclusão
+
+Etapa 09.11 tecnicamente homologada.
+
+O merge na main permanece pendente na etapa 09.12.
+
+O workflow n8n permanece sem alterações.
